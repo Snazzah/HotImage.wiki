@@ -40,7 +40,16 @@
 
         // [string?] The color of the badge & button
         // See here: https://modesta.alexflipnote.dev/colours#all-colours
-        "color": "pumpkin"
+        "color": "pumpkin",
+
+        // [boolean?] Displays a red NSFW badge next to the title (does NOT automatically hide background)
+        "nsfw": false,
+
+        // [boolean?] Whether to display the parallax background
+        "show_bg": true,
+
+        // [string?] Replaces the randomly fetched image with the set image URL
+        "bg": "https://coffee.alexflipnote.dev/PVwca8ZGM8o_coffee.jpg"
       }
     },
 
