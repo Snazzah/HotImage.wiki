@@ -24,7 +24,7 @@
 
     // [object?] The metadata for each category, matching keys by category keys
     "category_info": {
-      "_coffee": {
+      "example_coffee": {
         // [string?] The title of the category
         "title": "Coffee!",
 
