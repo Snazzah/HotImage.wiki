@@ -34,11 +34,11 @@
         // [string?] The text on the random image button
         "random_button_text": "Get a coffee!",
 
-        // [string] The text color of the button
+        // [string?] The text color of the button
         // See here: https://modesta.alexflipnote.dev/colours#all-colours
         "text-color": "light",
 
-        // [string?] The color of the badge & button
+        // [string] The color of the badge & button
         // See here: https://modesta.alexflipnote.dev/colours#all-colours
         "color": "pumpkin",
 
