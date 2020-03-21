@@ -32,7 +32,7 @@
         "description": "Start your day with a lovely coffee~",
 
         // [string?] The text on the random image button
-        "random_button_text": "Get a coffee!",
+        "random_button_text": "Get some coffee!",
 
         // [string?] The text color of the button
         // See here: https://modesta.alexflipnote.dev/colours#all-colours
